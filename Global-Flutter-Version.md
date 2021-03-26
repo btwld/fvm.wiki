@@ -1,0 +1,1 @@
+FVM allows you to set a global Flutter version.
